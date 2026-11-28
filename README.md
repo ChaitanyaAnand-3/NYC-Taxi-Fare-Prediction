@@ -1,6 +1,6 @@
 # NYC taxi fare ANN
 
-This project uses the ANN and preprocessing approach in `comple (1).ipynb`. The target is `fare_amount`, the historical base fare.
+This project uses the ANN and preprocessing approach in `NYC taxi`. The target is `fare_amount`, the historical base fare.
 
 ## Run the Streamlit app in VS Code
 
