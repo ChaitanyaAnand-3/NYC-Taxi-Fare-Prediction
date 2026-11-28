@@ -1,6 +1,6 @@
 # NYC taxi fare ANN
 
-This project uses the ANN and preprocessing approach in `NYC taxi`. The target is `fare_amount`, the historical base fare.
+This project uses the ANN and preprocessing approach in `NYC taxi.ipynb`. The target is `fare_amount`, the historical base fare.
 
 ## Run the Streamlit app in VS Code
 
@@ -12,7 +12,7 @@ python --version
 python -m pip install -r requirements.txt
 ```
 
-In VS Code, select `.venv312` as the notebook kernel. The trained files are already in `ann_output_comple1`. To regenerate them, run the data preparation and ANN cells in `comple (1).ipynb` through its ANN evaluation, then run the new **Save the ANN model and preprocessing pipeline for Streamlit** cell at the bottom. You can skip the later Optuna/XGBoost comparison cells for this app. That cell saves:
+In VS Code, select `.venv312` as the notebook kernel. The trained files are already in `ann_output_comple1`. To regenerate them, run the data preparation and ANN cells in `NYC taxi.ipynb` through its ANN evaluation, then run the new **Save the ANN model and preprocessing pipeline for Streamlit** cell at the bottom. You can skip the later Optuna/XGBoost comparison cells for this app. That cell saves:
 
 - `ann_output_comple1/taxi_fare_ann.keras` — the Keras neural network
 - `ann_output_comple1/preprocessing_pipeline.pkl` — the fitted sklearn `ColumnTransformer` pipeline
