@@ -1,0 +1,16 @@
+# Python environments and local editor settings
+.venv/
+.venv312/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Large source data should not be uploaded to GitHub
+/yellow_tripdata_2015-01.csv
+
+# Superseded generated model and presentation files
+/ann_output/
+/ann_taxi_fare.py
+/NYC_Taxi_Fare_ANN.ipynb
+/NYC_Taxi_Fare_Prediction.pptx
+/NYC_Taxi_Fare_Prediction_Revised.pptx
